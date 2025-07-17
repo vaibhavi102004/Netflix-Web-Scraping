@@ -5,22 +5,21 @@
 This project demonstrates web scraping using Python to extract data about Netflix Original programs from Wikipedia. The scraped data can be used for analysis, visualization, or further processing.
 
 <h2>Project Overview</h2>
-<ol>
 Scrapes original content listings from Wikipedia<br>
 
 Uses Python libraries like urllib, BeautifulSoup, and pandas<br>
 
- Parses HTML content to extract structured data<br>
+Parses HTML content to extract structured data<br>
 
 Cleans and stores the data in a structured format (DataFrame / CSV)<br>
 
 <h1>Tech Stack & Libraries</h1>
-<ol>
+
 Python 3.x<br>
 BeautifulSoup4 — For parsing HTML<br>
 urllib.request — For fetching web page content<br>
 pandas — For data cleaning and analysis<br>
-</ol>
+
 
 <h1> Project Structure</h1>
 Netflix_originals.ipynb  <br>
