@@ -44,7 +44,7 @@ How It Works
 
 Web scraping typically follows three steps:
 1. Fetch. Your script sends an HTTP request to a website's server to download the raw HTML code of the page.
-2. Parse. The script searches through the downloaded HTML tags (like <div>, <h1>, or <table>) to isolate the exact text or links you want.
+2. Parse. The script searches through the downloaded HTML tags (like div or table or h1) to isolate the exact text or links you want.
 3. Store. The extracted information is cleaned and exported to a file (CSV, JSON, Excel) or a database.
 
 Popular Python Scraping Tools
