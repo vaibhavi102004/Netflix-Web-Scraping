@@ -61,6 +61,7 @@ Python is the most popular language for scraping because it offers specialized l
 • Scrapy — A full-featured framework built for large-scale crawling across thousands of pages asynchronously.
 
 Common Uses & Best Practices
+
 • Use cases. People use web scraping for e-commerce price monitoring, market research, aggregating job listings, and gathering datasets for machine learning.
 
 • Etiquette and legality. Always check a website's robots.txt file and Terms of Service before scraping. Scraping publicly available data is generally legal, provided you do not bypass login walls, violate copyright laws, or overload a site's servers with too many rapid requests.
