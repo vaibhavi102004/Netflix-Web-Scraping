@@ -48,7 +48,6 @@ Web scraping typically follows three steps:
 3. Store. The extracted information is cleaned and exported to a file (CSV, JSON, Excel) or a database.
 
 Popular Python Scraping Tools
-
 Python is the most popular language for scraping because it offers specialized libraries for different types of websites:
 • Requests — Sends HTTP requests to download static web pages quickly.
 • Beautiful Soup — Parses raw HTML and XML into a searchable tree, making it easy to pull out specific elements. Several users on r/learnpython note that pairing requests with BeautifulSoup is the best starting point for beginners tackling simple, static sites.
@@ -56,7 +55,6 @@ Python is the most popular language for scraping because it offers specialized l
 • Scrapy — A full-featured framework built for large-scale crawling across thousands of pages asynchronously.
 
 Common Uses & Best Practices
-
 • Use cases. People use web scraping for e-commerce price monitoring, market research, aggregating job listings, and gathering datasets for machine learning.
 • Etiquette and legality. Always check a website's robots.txt file and Terms of Service before scraping. Scraping publicly available data is generally legal, provided you do not bypass login walls, violate copyright laws, or overload a site's servers with too many rapid requests.
 
